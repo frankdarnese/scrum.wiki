@@ -23,3 +23,12 @@ This is based on one of my last and really successful project that lasted for 2 
 
 (of which between 80% to 95% is an average completion and 95% a successful one. Few times we also completed over 120% of tasks).
 
+BREAKING IT DOWN:
+***
+
+
+80 : 3 = 26.7 Story Point
+
+
+**ESTIIMATE OF ONE SPRINT STORY POINTS TO BE COMPLETED BY 2 DEVELOPERS**
+
