@@ -27,7 +27,7 @@ This is based on one of my past 3 years and on my last and really successful pro
 
 BREAKING IT DOWN:
 
-80 : 3 = 26.7 Story Point
+80 : 3 = 26.7 Story Point for each developer in one Sprint life-cycle
 
 
 
