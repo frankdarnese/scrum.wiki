@@ -23,7 +23,7 @@ This is based on one of my past 3 years and on my last and really successful pro
 
 **80 Story Points** 
 
-(of which between 80% to 95% is an average completion and 95% a successful one. Few times we also completed over 120% of tasks).
+(of which between 80% to 95% is an average completion and 95% a successful one. Few times we also completed over 110% of tasks).
 
 BREAKING IT DOWN:
 
