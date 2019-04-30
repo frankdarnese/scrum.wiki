@@ -1,0 +1,18 @@
+# Story Points Example 
+(This is cheating as there is NO time estimation in Scrum! But at least you can get a rough idea on how long it is going to take to complete a task.
+Again this is really important: do not make time estimation based on this).
+
+1/2 = 	less than 2 hours (it shouldn’t be almost never used)
+1  = 	between 2 to 3 hours
+2 = 	around half day
+3 = 	around 1 day
+5 = 	between 1 to 2 days
+8 = 	around 2 days
+13 = 	between 2 to 3 days
+20 = 	between 3 to 5 days
+40 = 	between 5 to 8 days
+100 = 	more than 8 days
+
+
+
+https://theagiledirector.com/article/2016/02/18/how-to-manage-working-on-multiple-projects-simultaneously/
