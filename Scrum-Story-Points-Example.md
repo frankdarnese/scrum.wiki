@@ -1,6 +1,6 @@
 ### PLEASE NOTE:
 (This is cheating as there is **NO** time estimation in **Scrum**! But at least you can get a rough idea on how long it is going to take to complete a task.
-Again this is really important: **do not make time estimation based on this** as Scrum avoids at all costs making time estimation for obvious coding reasons).
+Again this is really important: **do not make time estimation based on this** as Scrum avoids at all costs making time estimation for obvious technical reasons).
 
 * 1/2 = less than 2 hours
 * 1  = 	between 2 to 3 hours
