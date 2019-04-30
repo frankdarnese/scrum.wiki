@@ -19,6 +19,5 @@ Again this is really important: **do not make time estimation based on this** as
 
 This is based on one of my last and really successful project that lasted for 2 years.
 
-**80 Story Points** 
-(of which between 80% to 95% is an average completion and 95% a successful one)
+**80 Story Points** (of which between 80% to 95% is an average completion and 95% a successful one. Few times we also completed over 120% of tasks).
 
