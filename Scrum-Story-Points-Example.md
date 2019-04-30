@@ -13,7 +13,9 @@ Again this is really important: **do not make time estimation based on this** as
 * 40 = 	between 5 to 8 days
 * 100 = 	more than 8 days
 
---
+
+***
+
 
 **EXAMPLE OF ONE SPRINT STORY POINTS COMPLETED BY 2 SENIOR + 1 MID-LEVEL DEVELOPER**
 
@@ -24,11 +26,14 @@ This is based on one of my last and really successful project that lasted for 2 
 (of which between 80% to 95% is an average completion and 95% a successful one. Few times we also completed over 120% of tasks).
 
 BREAKING IT DOWN:
-***
-
 
 80 : 3 = 26.7 Story Point
 
 
+**53 Story Points** 
+
 **ESTIIMATE OF ONE SPRINT STORY POINTS TO BE COMPLETED BY 2 DEVELOPERS**
 
+53
+
+26.7 Story Points each developer in one Sprint life-cycle
