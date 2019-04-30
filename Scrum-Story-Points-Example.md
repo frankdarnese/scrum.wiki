@@ -16,5 +16,6 @@ Again this is really important: **do not make time estimation based on this** as
 
 ### EXAMPLE OF ONE SPRINT STORY POINTS COMPLETED BY 2 SENIOR + 1 MID-LEVEL DEVELOPER
 
-80 Story Points (of which between 80% to 95% was an average completion and 95% a successful one)
+**80 Story Points** 
+(of which between 80% to 95% was an average completion and 95% a successful one)
 
