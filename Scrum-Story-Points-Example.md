@@ -13,6 +13,7 @@ Again this is really important: **do not make time estimation based on this** as
 * 40 = 	between 5 to 8 days
 * 100 = 	more than 8 days
 
+--
 
 **EXAMPLE OF ONE SPRINT STORY POINTS COMPLETED BY 2 SENIOR + 1 MID-LEVEL DEVELOPER**
 
