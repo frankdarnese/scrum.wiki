@@ -1,6 +1,6 @@
 ### Please Note:
 (This is cheating as there is **NO** time estimation in **Scrum**! But at least you can get a rough idea on how long it is going to take to complete a task.
-Again this is really important: **do not make time estimation based on this**).
+Again this is really important: **do not make time estimation based on this** as Scrum avoids at all costs making time estimation for obvious coding reasons).
 
 * 1/2 = less than 2 hours
 * 1  = 	between 2 to 3 hours
@@ -12,4 +12,9 @@ Again this is really important: **do not make time estimation based on this**).
 * 20 = 	between 3 to 5 days
 * 40 = 	between 5 to 8 days
 * 100 = 	more than 8 days
+
+
+### EXAMPLE OF ONE SPRINT STORY POINTS COMPLETED BY 2 SENIOR + 1 MID-LEVEL DEVELOPER
+
+80 Story Points (of which between 80% to 95% was an average completion and 95% a successful one)
 
