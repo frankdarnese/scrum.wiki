@@ -19,7 +19,7 @@ Again this is really important: **do not make time estimation based on this** as
 
 **EXAMPLE OF ONE SPRINT STORY POINTS COMPLETED BY 2 SENIOR + 1 MID-LEVEL DEVELOPER**
 
-This is based on one of my last and really successful project that lasted for 2 years.
+This is based on one of my past 3 years and on my last and really successful project that lasted for almost 2 years.
 
 **80 Story Points** 
 
