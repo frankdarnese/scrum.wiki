@@ -37,6 +37,9 @@ BREAKING IT DOWN:
 
 **ESTIIMATE OF ONE SPRINT STORY POINTS TO BE COMPLETED BY 2 DEVELOPERS**
 
+This is based on past 3 years of Story Points calibration.
+
 **53 Story Points** 
 
-26.7 Story Points each developer in one Sprint life-cycle
+
+(26.7 Story Points each developer in one Sprint life-cycle)
