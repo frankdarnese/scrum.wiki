@@ -1,6 +1,3 @@
-# Scrum Sprint Planning Agenda
-
-
 ## Requirements:
 
 - Clean Workspace + Projector ready
